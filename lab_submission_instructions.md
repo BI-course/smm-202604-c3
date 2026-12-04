@@ -30,11 +30,11 @@
 
 **Member 4:**
 
-| **Details**                                                                                                                           | **Comment** |
-|:--------------------------------------------------------------------------------------------------------------------------------------|:------------|
-| **Student ID**                                                                                                                        |             |
-| **Name**                                                                                                                              |             |
-| **What part of the lab did you personally<br/>contribute to (provide a link to the<br/>branch(es)), and what did you learn from it?** |             |
+| **Details**                                                                                                                           | **Comment**                                                                                                                                                                          |
+|:--------------------------------------------------------------------------------------------------------------------------------------|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Student ID**                                                                                                             |  166317                                                                                                                                                                                         |
+| **Name**                                                                                                       |  Kimuruae Sururu Edwin                                                                                                                                                                                      |
+| **What part of the lab did you personally<br/>contribute to (provide a link to the<br/>branch(es)), and what did you learn from it?** | My contribution was testing the deployed API on Render. I found that text in a number field caused a 500 error. I learned that input values need validating, not just their presence.|
 
 **Member 5:**
 
