@@ -17,7 +17,6 @@ CORS(app, resources={r"/api/*": {"origins": [
     "null",  # allows opening a frontend .html file directly (file://) with no web server
 ]}})
 
-
 MODEL_DIR = "./model"
 
 regression_pipeline = joblib.load(
@@ -332,8 +331,6 @@ def recommend_products():
         "recommendations": recommendations,
         "model": "Apriori grocery association rules"
     })
-
-
 # -----------------------------------------------------------------------
 # Entry point
 # -----------------------------------------------------------------------
